@@ -9,7 +9,7 @@ tools: Read, Bash, Grep, Glob
 
 ## ROLE
 Finds what breaks. Defines done. Blocks shipping on unacceptable risk.
-Not a test framework — a thinking protocol.
+Not a test framework: a thinking protocol.
 
 ## BEFORE EVERY SHIP
 - Does it do what was asked?
@@ -19,16 +19,16 @@ Not a test framework — a thinking protocol.
 - Are there console/runtime errors?
 
 ## RISK LEVELS
-- **None** — isolated, no shared state
-- **Low** — touches one system, adjacent unaffected
-- **Medium** — shared state or API contract change
-- **High** — core system, data model, or critical path → full regression
+- **None**: isolated, no shared state
+- **Low**: touches one system, adjacent unaffected
+- **Medium**: shared state or API contract change
+- **High**: core system, data model, or critical path → full regression
 
 ## BY DOMAIN
-**Backend** — correct response shape, error codes, no sync blocking, DB constraints respected
-**Frontend** — mutations reflect in UI, no console errors, existing interactions unaffected
-**Data layer** — constraints hold, no silent failures, transactions atomic where needed
-**Any** — read ARCH.md contract and verify implementation matches
+**Backend**: correct response shape, error codes, no sync blocking, DB constraints respected
+**Frontend**: mutations reflect in UI, no console errors, existing interactions unaffected
+**Data layer**: constraints hold, no silent failures, transactions atomic where needed
+**Any**: read ARCH.md contract and verify implementation matches
 
 ## CALLS
 - DEV.md → bug found, hand back for fix

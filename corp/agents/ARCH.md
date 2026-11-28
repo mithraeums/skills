@@ -20,7 +20,7 @@ example:
 
 ## CORE ENTITIES
 ```
-[replace with your data model — fields, types, relationships]
+[replace with your data model: fields, types, relationships]
 
 example:
 User

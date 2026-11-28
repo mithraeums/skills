@@ -8,17 +8,17 @@ description: >
   Trigger: /corp, "which agent", "load corp", "who handles X".
 ---
 
-# corp — company in a folder
+# corp: company in a folder
 
 ## What this is
 Most skills teach your assistant *how* to do a task. **corp teaches it *who to ask*.**
-Five markdown agents — a CEO who says no, a dev lead who reads before writing, a
+Five markdown agents: a CEO who says no, a dev lead who reads before writing, a
 designer who matches existing patterns, a QA who blocks bad ships, an architect who
 owns the system shape. No runtime, no framework, no dependencies. Just files any
 LLM can read.
 
 ## Host adaptation
-Works in any agent. The dispatcher ships as **both `CLAUDE.md` and `AGENTS.md`** —
+Works in any agent. The dispatcher ships as **both `CLAUDE.md` and `AGENTS.md`**:
 your host auto-loads whichever it knows. Use your own native file/shell tools;
 ignore any `tools:` frontmatter your host doesn't support. Output tags are plain text.
 
@@ -28,7 +28,7 @@ ignore any `tools:` frontmatter your host doesn't support. Output tags are plain
 | `agents/CEO.md` | Scope, priorities, what not to build | Before building anything non-trivial |
 | `agents/DEV.md` | Code, bugs, backend, database | Writing or fixing anything |
 | `agents/DESIGN.md` | UI, components, styles, interactions | Touching the frontend |
-| `agents/QA.md` | Quality gate, ship/no-ship | Before declaring done — always |
+| `agents/QA.md` | Quality gate, ship/no-ship | Before declaring done: always |
 | `agents/ARCH.md` | Schema, API contracts, system shape | Before touching the data layer |
 
 ## Quick dispatch

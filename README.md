@@ -30,6 +30,7 @@ Each skill is one folder. Take what you want.
 |---|---|
 | [corp](corp/) | a company in a folder: CEO, DEV, DESIGN, QA and ARCH agents that route work by domain |
 | [brief](brief/) | token-lean answers: 50 to 75 percent shorter, every fact kept |
+| [review](review/) | read a diff for the bugs it adds, each proven with an input, a line and the wrong result |
 | [debug](debug/) | evidence, repro, proof: find the real cause, pin the fix with a test that fails without it |
 | [gitflow](gitflow/) | a reviewed push flow: the agent prepares, you read it and push with y/N scripts; sets itself up by asking where things go |
 | [memory](memory/) | durable memory across sessions: a `MEMORY.md` index and one fact per file |
@@ -39,6 +40,8 @@ Each skill is one folder. Take what you want.
 | [changelog](changelog/) | one clean CHANGELOG entry from a diff or a session, in the project's voice |
 | [release](release/) | bump versions everywhere, write the changelog, plan the push order |
 | [ship](ship/) | the pre-push gate: builds, sanitizers, versions, changelog, docs; PASS or BLOCKED |
+| [egress](egress/) | every call out to the network, and which ones fire on their own: checks a no-telemetry claim |
+| [readme](readme/) | a README that matches the binary: install, first run, flags and promises checked against the code |
 
 ## Install
 

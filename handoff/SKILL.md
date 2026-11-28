@@ -8,7 +8,7 @@ description: >
   Trigger: /handoff, "wrap up", "save state", "where were we", "hand off", "session notes".
 ---
 
-# handoff — resume in seconds
+# handoff: resume in seconds
 
 ## What this is
 A single living state doc that answers, for the next session: *what's done, what's
@@ -21,14 +21,14 @@ next, and what will bite you.* Optimized for fast re-entry, not completeness.
 - When the user asks to wrap up or save state.
 
 ## Where
-A durable file the next session loads first — e.g. `STATE.md` at repo root, or a
+A durable file the next session loads first: e.g. `STATE.md` at repo root, or a
 `project` memory (see the `memory` skill). One file; keep it current by editing in
 place, not appending forever. Point the host's instruction file at it so it loads first:
 `CLAUDE.md` for Claude Code, `AGENTS.md` for Codex, OpenCode and Cursor (hako reads either).
 
 ## Structure
 ```markdown
-# STATE — <project> (updated <absolute date>)
+# STATE: <project> (updated <absolute date>)
 
 ## ★ Start here
 <the one or two sentences that orient someone instantly>
@@ -37,7 +37,7 @@ place, not appending forever. Point the host's instruction file at it so it load
 - <what's complete + how it was confirmed>
 
 ## Open / next
-1. <next action, most important first> — <why / blocker>
+1. <next action, most important first>: <why / blocker>
 
 ## Decisions (don't re-litigate)
 - <choice made + the reason, so it isn't reopened>

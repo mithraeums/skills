@@ -8,7 +8,7 @@ description: >
   Trigger: /release, "cut a release", "bump version", "push order", "ship it", "tag".
 ---
 
-# release — bump, log, push, in order
+# release: bump, log, push, in order
 
 ## What this is
 A repeatable release discipline. Versions live in many files and multi-repo pushes
@@ -17,7 +17,7 @@ stressful recall into a generated checklist.
 
 ## 1. Version bump (use the `sync` discipline)
 Pick the bump (semver: patch = fix, minor = feature, major = break). Update the
-version in **every** spot — they drift:
+version in **every** spot (they drift):
 - source constant (`#define VERSION` / `__version__` / etc.)
 - package metadata (package.json, Cargo.toml, pyproject, …)
 - README badge + any mockup/screenshot text
@@ -29,7 +29,7 @@ Re-grep the old version; remaining hits must be historical (dated changelog) onl
 ## 2. Changelog entry
 Add a dated section under the new version. Group **Added / Changed / Fixed /
 Removed**. Lead each line with the user-visible effect; include the *why* when a
-change reverses or surprises. Keep prior entries intact — they're history, never edit
+change reverses or surprises. Keep prior entries intact: they're history, never edit
 old versions to match new reality.
 
 ## 3. Push order (single repo)
@@ -48,7 +48,7 @@ Emit it as a checklist file (e.g. `PUSH.md`) the user can walk top-to-bottom.
 
 ## Checklist template
 ```markdown
-# PUSH — <suite> (<date>)
+# PUSH: <suite> (<date>)
 order: A (vX) → B (vY) → site → profile
 - [ ] A: <changed> · commit "<msg>" · tag vX · verify <…>
 - [ ] B: <changed> · commit "<msg>" · tag vY · verify <…>
@@ -56,7 +56,7 @@ order: A (vX) → B (vY) → site → profile
 ```
 
 ## Rules
-- Never reuse a public tag — if vX shipped wrong, ship vX+1, don't force-retag.
+- Never reuse a public tag: if vX shipped wrong, ship vX+1, don't force-retag.
 - Don't claim released until CI is green / the artifact exists.
 - State plainly what's pushed vs pending.
 

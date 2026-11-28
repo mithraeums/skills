@@ -8,8 +8,8 @@
 - Dispatch protocol and token rules in `CLAUDE.md`
 
 **You own these:**
-- `[PROJECT]` block in `CLAUDE.md` — your stack, structure, conventions
-- Entity/contract section in `ARCH.md` — your data model and API shapes
+- `[PROJECT]` block in `CLAUDE.md`: your stack, structure, conventions
+- Entity/contract section in `ARCH.md`: your data model and API shapes
 
 That's it. Two edits. Everything else works as-is.
 
@@ -27,10 +27,10 @@ Docs: where to find more context
 Conventions: tabs/spaces, naming style, async patterns, etc.
 ```
 
-The `Conventions` line is important — DEV and DESIGN derive style from here, not from hardcoded rules.
+The `Conventions` line is important: DEV and DESIGN derive style from here, not from hardcoded rules.
 
 ### 2. Fill in `ARCH.md`
-Replace the placeholder sections with your actual system diagram, entities, and API conventions. Keep it under 40 lines — if it's longer, you're writing docs, not an architecture reference.
+Replace the placeholder sections with your actual system diagram, entities, and API conventions. Keep it under 40 lines: if it's longer, you're writing docs, not an architecture reference.
 
 ### 3. Done
 All agents read `[PROJECT]` at runtime. They infer what they don't know from existing code.
@@ -39,7 +39,7 @@ All agents read `[PROJECT]` at runtime. They infer what they don't know from exi
 
 ## Composing With Other Instructions
 
-corp is designed to layer with existing `CLAUDE.md` content, wiki files, `AGENTS.md`, or any other context files you already use. The agents defer to `[PROJECT]` — so whatever you put there is what they operate from.
+corp is designed to layer with existing `CLAUDE.md` content, wiki files, `AGENTS.md`, or any other context files you already use. The agents defer to `[PROJECT]`, so whatever you put there is what they operate from.
 
 If you have existing instructions: paste the relevant parts into `[PROJECT]` or link to them. Corp reads what it's given.
 
@@ -49,7 +49,7 @@ If you have existing instructions: paste the relevant parts into `[PROJECT]` or 
 
 When a domain grows large enough (auth, infra, ML, data pipeline):
 
-1. Copy any agent as a template — `ROLE · KNOWS · CALLS · OUTPUT`
+1. Copy any agent as a template: `ROLE · KNOWS · CALLS · OUTPUT`
 2. Keep it under 40 lines
 3. Add to Agent Map in `CLAUDE.md`
 4. Reference from relevant existing agents' `CALLS` sections

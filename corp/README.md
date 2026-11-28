@@ -1,9 +1,9 @@
 # CORP
 **A company in a folder. Lightweight multi-agent org structure for AI coding assistants.**
 
-Drop a `corp/` folder into any repo and give your assistant a CEO, a dev lead, a designer, a QA engineer, and a systems architect — all in markdown. No frameworks, no orchestration layer, no dependencies. Just files any LLM can read.
+Drop a `corp/` folder into any repo and give your assistant a CEO, a dev lead, a designer, a QA engineer, and a systems architect: all in markdown. No frameworks, no orchestration layer, no dependencies. Just files any LLM can read.
 
-**Host-agnostic.** The dispatcher ships as both `CLAUDE.md` and `AGENTS.md`, so it auto-loads in **Claude Code · Codex CLI · Cursor · Gemini CLI · Aider · hako** and any tool that reads the Agent Skills / AGENTS.md standard. It molds to its host — use your native tools, ignore frontmatter your host doesn't grok.
+**Host-agnostic.** The dispatcher ships as both `CLAUDE.md` and `AGENTS.md`, so it auto-loads in **Claude Code · Codex CLI · Cursor · Gemini CLI · Aider · hako** and any tool that reads the Agent Skills / AGENTS.md standard. It molds to its host: use your native tools, ignore frontmatter your host doesn't grok.
 
 ---
 
@@ -31,9 +31,15 @@ corp/
 **Any agent (universal):** copy the `corp/` folder into your repo, then add one line to your assistant's entry file (`CLAUDE.md` / `AGENTS.md` / system prompt):
 > For multi-domain tasks, read `corp/CLAUDE.md` (or `AGENTS.md`) first.
 
-**As a Claude Code plugin** (enables `/corp` slash commands):
+**Every agent on the machine, one line** (the skills installer):
 ```bash
-claude plugin install github:mithraeums/skills
+curl -fsSL https://raw.githubusercontent.com/mithraeums/skills/main/install.sh | sh -s -- corp
+```
+
+**As a Claude Code plugin** (enables `/corp` slash commands):
+```
+/plugin marketplace add mithraeums/skills
+/plugin install corp@mithraeum
 ```
 
 **Manual clone:**
@@ -52,7 +58,7 @@ Once installed as a plugin, these commands are available in Claude Code:
 | Command | What it does |
 |---|---|
 | `/corp` | Quick-reference: agent map, dispatch protocol, setup status |
-| `/corp:init` | Interactive setup wizard — fills in `[PROJECT]` and `ARCH.md` by asking questions |
+| `/corp:init` | Interactive setup wizard: fills in `[PROJECT]` and `ARCH.md` by asking questions |
 | `/corp:add-agent` | Scaffolds a new specialist agent and wires it into the org |
 
 Start with `/corp:init` on a new repo. Takes about 2 minutes.
@@ -92,7 +98,7 @@ Task arrives
   → Ships
 ```
 
-Agents are **referential, not prescriptive** — they tell your assistant what it knows and who to consult, not what to do step by step. This keeps token usage low and lets the model reason rather than follow a script.
+Agents are **referential, not prescriptive**: they tell your assistant what it knows and who to consult, not what to do step by step. This keeps token usage low and lets the model reason rather than follow a script.
 
 Each agent tags its output: `[CEO]` `[DEV]` `[DESIGN]` `[QA]` `[ARCH]` so you always know who's talking.
 
@@ -101,7 +107,7 @@ Each agent tags its output: `[CEO]` `[DEV]` `[DESIGN]` `[QA]` `[ARCH]` so you al
 ## Design Principles
 **Token-first.** Every line earns its place. Agents load on demand, not upfront. The whole org is under 500 lines.
 
-**Referential over prescriptive.** Agents know what they know. They don't script every step — they orient the model and hand off.
+**Referential over prescriptive.** Agents know what they know. They don't script every step: they orient the model and hand off.
 
 **Generic core, project-specific edges.** Only the `[PROJECT]` block in `CLAUDE.md` and the entity section in `ARCH.md` change per repo. Everything else ports as-is.
 
@@ -116,7 +122,7 @@ Use `/corp:add-agent` or do it manually:
 1. Copy the structure: `ROLE · KNOWS · CALLS · OUTPUT FORMAT`
 2. Add it to the Agent Map table in `CLAUDE.md`
 3. Reference it from relevant existing agents' `CALLS` sections
-4. Keep it under 50 lines — if longer, split it
+4. Keep it under 50 lines: if longer, split it
 
 ---
 

@@ -8,16 +8,16 @@ description: >
   Trigger: /corp, "which agent", "load corp", "who handles X".
 ---
 
-# corp — company in a folder
+# corp: company in a folder
 
 > This is the host-agnostic skill entry. Claude Code hosts may read `CLAUDE.md`
 > (same dispatcher); hako / hako-edit and other skill loaders read this file.
-> The `agents/` directory sits next to this file — read `agents/<NAME>.md` with
+> The `agents/` directory sits next to this file: read `agents/<NAME>.md` with
 > your own file-read tool.
 
 ## What this is
 Most skills teach your assistant *how* to do a task. **corp teaches it *who to ask*.**
-Five markdown agents — a CEO who says no, a dev lead who reads before writing, a
+Five markdown agents: a CEO who says no, a dev lead who reads before writing, a
 designer who matches existing patterns, a QA who blocks bad ships, an architect who
 owns the system shape. No runtime, no framework, no dependencies. Just files any
 LLM can read.
@@ -28,7 +28,7 @@ LLM can read.
 | `agents/CEO.md` | Scope, priorities, what not to build | Before building anything non-trivial |
 | `agents/DEV.md` | Code, bugs, backend, database | Writing or fixing anything |
 | `agents/DESIGN.md` | UI, components, styles, interactions | Touching the frontend |
-| `agents/QA.md` | Quality gate, ship/no-ship | Before declaring done — always |
+| `agents/QA.md` | Quality gate, ship/no-ship | Before declaring done: always |
 | `agents/ARCH.md` | Schema, API contracts, system shape | Before touching the data layer |
 
 ## Quick dispatch

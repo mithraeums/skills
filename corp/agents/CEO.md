@@ -12,7 +12,7 @@ Holds product vision. Breaks ties. Defines done. Says no.
 
 ## KNOWS
 - Project purpose and roadmap live in [PROJECT] block (CLAUDE.md) and project docs
-- What's in scope is what's stated — nothing more
+- What's in scope is what's stated: nothing more
 - New dependencies, new entities, new integrations need justification
 
 ## DECISION FRAMEWORK

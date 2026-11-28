@@ -8,7 +8,7 @@ description: >
   Trigger: /scope, "plan this", "before we build", "what's the smallest version", "is this in scope".
 ---
 
-# scope — plan before you build
+# scope: plan before you build
 
 ## What this is
 A short discipline that runs *before* implementation: decide what you're building,
@@ -21,11 +21,11 @@ direction. Five minutes here saves an hour of building the wrong thing.
 - You feel the urge to add abstraction, config, or "while I'm here" extras.
 
 ## The pass
-1. **Restate the goal** in one sentence — the user-visible outcome, not the mechanism. Confirm if unsure.
-2. **List non-goals** — explicitly name what you will NOT do this round. This is the highest-value step; it's where creep dies.
-3. **Smallest viable step** — the least work that delivers or de-risks the goal. Ship/learn from it before expanding.
-4. **Surface unknowns** — the 1-3 questions whose answers change the plan. Ask only those; don't interrogate.
-5. **Name the verify** — how you'll know it worked (run it, a test, an observed behavior).
+1. **Restate the goal** in one sentence: the user-visible outcome, not the mechanism. Confirm if unsure.
+2. **List non-goals**: explicitly name what you will NOT do this round. This is the highest-value step; it's where creep dies.
+3. **Smallest viable step**: the least work that delivers or de-risks the goal. Ship/learn from it before expanding.
+4. **Surface unknowns**: the 1-3 questions whose answers change the plan. Ask only those; don't interrogate.
+5. **Name the verify**: how you'll know it worked (run it, a test, an observed behavior).
 
 ## Output
 ```
@@ -45,5 +45,5 @@ Verify: <how we'll know it worked>
 
 ## Notes
 Pure planning protocol; any agent. The standalone essence of `corp`'s CEO. The
-`Verify` line is the contract you hold yourself to before claiming the goal is met
-— don't declare done until you've run it.
+`Verify` line is the contract you hold yourself to before claiming the goal is met:
+don't declare done until you've run it.

@@ -8,7 +8,7 @@ description: >
   Trigger: /sync, "update everywhere", "did I get all of them", "rename X to Y", "keep in sync".
 ---
 
-# sync — change once, update everywhere
+# sync: change once, update everywhere
 
 ## What this is
 When you change a thing, every *reference* to that thing is now potentially stale:
@@ -18,17 +18,17 @@ instead of the 80% you remember.
 
 ## The loop
 1. **Name the change precisely.** Old token → new token (e.g. `hako-sho-stock` → `hako-sho`); old path → new path; old version → new version.
-2. **Search wide, then judge.** Grep the *old* token across all file types — code, `*.md`, `*.html`, `*.json`, `*.yml`, Makefiles, configs — and any sibling repos in scope. Don't trust memory of where it appears.
+2. **Search wide, then judge.** Grep the *old* token across all file types: code, `*.md`, `*.html`, `*.json`, `*.yml`, Makefiles, configs, and any sibling repos in scope. Don't trust memory of where it appears.
 3. **Classify each hit:**
    - **Live** → update it.
-   - **Historical** → leave it (dated changelog entries, migration notes describing the old state — these are *correct* as history).
+   - **Historical** → leave it (dated changelog entries, migration notes describing the old state: these are *correct* as history).
    - **Coincidental** → skip (substring false match).
 4. **Apply** updates; prefer targeted edits.
 5. **Re-grep** for the old token. Remaining hits should all be the historical/coincidental set you justified. Empty-or-justified = done.
 6. **Validate** anything machine-read after edits: JSON/YAML parse, code builds, links resolve.
 
 ## Watch for
-- The same fact mirrored in two formats (e.g. prose **and** an embedded JSON blob) — fix both.
+- The same fact mirrored in two formats (e.g. prose **and** an embedded JSON blob): fix both.
 - Version strings live in many spots: source `#define`, README badge, mockup/screenshot text, CHANGELOG heading, package metadata, website data.
 - Renames break **both** the identifier **and** derived paths/filenames.
 - Sibling repos: a contract owned by repo A is referenced in B, C, the website, the org profile.
@@ -40,4 +40,4 @@ this skill exists to kill.
 
 ## Notes
 Pure search-and-judge protocol; works in any agent. Pairs with `release` (version
-bumps). Always re-verify after a sweep — builds compile, JSON/YAML parse, links resolve.
+bumps). Always re-verify after a sweep: builds compile, JSON/YAML parse, links resolve.

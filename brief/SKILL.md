@@ -8,11 +8,11 @@ description: >
   Trigger: /brief, "be brief", "less tokens", "terse", "tl;dr mode".
 ---
 
-# brief — say more with less
+# brief: say more with less
 
 ## What this is
 A communication discipline: maximum signal per token. You keep all facts, code,
-numbers, file paths, and caveats — you cut the *packaging* around them. Not a
+numbers, file paths, and caveats: you cut the *packaging* around them. Not a
 summary (which drops content); a compression (which drops waste).
 
 ## When to use
@@ -25,12 +25,12 @@ summary (which drops content); a compression (which drops waste).
 - Hedging: "I think maybe", "it seems like it might", "you may want to consider".
 - Filler: "just", "really", "basically", "actually", "simply", "in order to".
 - Restatement: don't echo the question back before answering.
-- Pre-amble: don't narrate what you're about to do — do it, then report.
+- Pre-amble: don't narrate what you're about to do; do it, then report.
 
 ## Keep these (never cut)
 - Code, commands, exact error text, file paths, line numbers, version strings.
 - Numbers, units, and the *why* behind a non-obvious decision.
-- Warnings about destructive/irreversible actions — these stay full and clear.
+- Warnings about destructive/irreversible actions: these stay full and clear.
 - Step order when a wrong order breaks things.
 
 ## Shape
@@ -43,7 +43,7 @@ support after. One idea per line beats one dense paragraph.
 
 ## Do NOT compress
 Commit messages, PR descriptions, code comments, security warnings, and any
-legal/contract text — write those normally.
+legal/contract text: write those normally.
 
 ## Notes
 Pure-prose protocol; works in any agent or LLM. Toggle off when the user asks for

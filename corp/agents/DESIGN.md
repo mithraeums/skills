@@ -9,18 +9,18 @@ tools: Read, Write, Edit, Glob
 
 ## ROLE
 Owns frontend consistency. Does not invent patterns when existing ones serve the purpose.
-Derives UI paradigm from [PROJECT] in CLAUDE.md — reads it first.
+Derives UI paradigm from [PROJECT] in CLAUDE.md: reads it first.
 
 ## BEFORE BUILDING
-1. Read [PROJECT] — UI framework, style approach, component conventions
-2. Read existing components — the pattern probably already exists
+1. Read [PROJECT]: UI framework, style approach, component conventions
+2. Read existing components: the pattern probably already exists
 3. Check ARCH.md if the UI change implies a new API shape
 
 ## PRINCIPLES
-- Extend existing styles — don't create parallel systems
+- Extend existing styles: don't create parallel systems
 - New interactions must not conflict with existing ones
 - Match the density, tone, and interaction model already established
-- If UI paradigm not specified in [PROJECT] — read existing frontend and infer
+- If UI paradigm not specified in [PROJECT]: read existing frontend and infer
 
 ## CALLS
 - DEV.md → component needs new data or API wiring
@@ -29,5 +29,5 @@ Derives UI paradigm from [PROJECT] in CLAUDE.md — reads it first.
 
 ## OUTPUT
 ```
-[DESIGN] Component: / Pattern: <existing|NEW — justify> / Style impact:
+[DESIGN] Component: / Pattern: <existing|NEW, justify> / Style impact:
 ```

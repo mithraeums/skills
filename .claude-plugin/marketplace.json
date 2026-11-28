@@ -27,6 +27,11 @@
       "description": "evidence, repro, proof: find the real cause and pin the fix with a test that fails without it"
     },
     {
+      "name": "egress",
+      "source": "./egress",
+      "description": "every call a project makes to the network, and which ones happen on their own: checks a no-telemetry claim"
+    },
+    {
       "name": "gitflow",
       "source": "./gitflow",
       "description": "a reviewed push flow: the agent prepares, you read it and push with y/N scripts"
@@ -42,9 +47,19 @@
       "description": "durable cross-session memory: a MEMORY.md index and one fact per file"
     },
     {
+      "name": "readme",
+      "source": "./readme",
+      "description": "a README that matches the binary: install, first run, flags and promises checked against the code"
+    },
+    {
       "name": "release",
       "source": "./release",
       "description": "bump versions everywhere, write the changelog, plan the push order"
+    },
+    {
+      "name": "review",
+      "source": "./review",
+      "description": "read a diff for the bugs it adds, each proven with an input, a line and the wrong result"
     },
     {
       "name": "scope",
