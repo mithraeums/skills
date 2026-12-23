@@ -64,7 +64,7 @@ replaced.
 /plugin install debug@mithraeum
 ```
 
-**hako** (the CLI, hake's Rei pane, hako studio):
+**hako** (the CLI, hake's code pane, hako studio):
 
 ```
 :skill install mithraeums/skills          all of them
